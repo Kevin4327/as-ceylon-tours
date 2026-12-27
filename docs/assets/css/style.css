@@ -1341,6 +1341,109 @@ ul, ol {
     }
 }
 
+/* Mobile-specific refinements (< 640px & < 440px) */
+@media (max-width: 639px) {
+    .site-header {
+        padding-block: 0.7rem;
+    }
+
+    .header-inner {
+        gap: 0.5rem;
+    }
+
+    .brand-name {
+        font-size: 1.15rem;
+    }
+
+    .brand-mark svg {
+        width: 28px;
+        height: 28px;
+    }
+
+    .lang-pill {
+        padding: 0.22rem 0.44rem;
+        font-size: 0.72rem;
+    }
+
+    .hero {
+        min-height: 100svh;
+        padding-block: 6.25rem 7.5rem;
+    }
+
+    .hero-title {
+        font-size: clamp(2.05rem, 8.5vw, 2.75rem);
+    }
+
+    .hero-subtitle {
+        font-size: var(--text-base);
+    }
+
+    .hero-actions .btn,
+    .river-highlight-actions .btn,
+    .cta-band-actions .btn {
+        min-height: 46px;
+        width: 100%;
+    }
+
+    .page-hero {
+        padding-block: 6.5rem 2.75rem;
+    }
+
+    .page-hero--photo {
+        min-height: 300px;
+    }
+
+    .tour-info-table th,
+    .tour-info-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .tour-info-table th {
+        padding-bottom: 0.25rem;
+    }
+
+    .tour-info-table td {
+        padding-top: 0.25rem;
+    }
+
+    .sl-map-panel-body {
+        padding: 1.25rem;
+    }
+
+    .sl-map-panel-actions .btn {
+        flex: 1 1 140px;
+        min-height: 44px;
+    }
+
+    .filter-btn {
+        min-height: 40px;
+        padding: 0.45rem 0.95rem;
+    }
+
+    .wa-float {
+        width: 52px;
+        height: 52px;
+        padding: 0;
+        justify-content: center;
+        inset-block-end: 1rem;
+        inset-inline-end: 1rem;
+    }
+
+    .site-footer {
+        padding-bottom: 5rem;
+    }
+
+    .lightbox-prev { inset-inline-start: 0.5rem; }
+    .lightbox-next { inset-inline-end: 0.5rem; }
+}
+
+@media (max-width: 420px) {
+    .brand-sub {
+        display: none;
+    }
+}
+
 /* ==========================================================================
    GALLERY & LIGHTBOX
    ========================================================================== */
