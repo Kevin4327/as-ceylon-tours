@@ -68,8 +68,19 @@
             slides.forEach((el, i) => el.classList.toggle('is-active', i === index));
             if (currentEl) currentEl.textContent = String(index + 1).padStart(2, '0');
             if (slideCopy[index]) {
-                if (titleEl) titleEl.textContent = slideCopy[index].title;
-                if (subtitleEl) subtitleEl.textContent = slideCopy[index].subtitle;
+                if (!reducedMotion && titleEl && subtitleEl) {
+                    titleEl.classList.add('is-swapping');
+                    subtitleEl.classList.add('is-swapping');
+                    window.setTimeout(() => {
+                        titleEl.textContent = slideCopy[index].title;
+                        subtitleEl.textContent = slideCopy[index].subtitle;
+                        titleEl.classList.remove('is-swapping');
+                        subtitleEl.classList.remove('is-swapping');
+                    }, 180);
+                } else {
+                    if (titleEl) titleEl.textContent = slideCopy[index].title;
+                    if (subtitleEl) subtitleEl.textContent = slideCopy[index].subtitle;
+                }
             }
         };
 
@@ -236,8 +247,12 @@
             }
 
             if (imgEl) {
-                imgEl.src = item.image;
-                imgEl.alt = item.name;
+                imgEl.classList.add('is-swapping');
+                window.setTimeout(() => {
+                    imgEl.src = item.image;
+                    imgEl.alt = item.name;
+                    imgEl.classList.remove('is-swapping');
+                }, 130);
             }
             if (titleEl) titleEl.textContent = item.name;
             if (badgeEl) badgeEl.hidden = !item.isHome;
@@ -331,5 +346,56 @@
         } else {
             window.addEventListener('load', initLeaflet);
         }
+    }
+
+    // 8. Subtle Editorial Scroll Reveals (transform + opacity only, reduced-motion safe)
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!prefersReduced && 'IntersectionObserver' in window) {
+        document.documentElement.classList.add('has-motion');
+        const revealSelectors = [
+            '.section-header',
+            '.split > *',
+            '.river-highlight-grid > *',
+            '.tour-card',
+            '.why-card',
+            '.dest-tile',
+            '.dest-detail-card',
+            '.lang-card',
+            '.gallery-item',
+            '.cta-band',
+            '.contact-card',
+            '.contact-form',
+            '.sl-map-layout > *',
+            '.tour-block',
+            '.tour-sidebar',
+        ];
+        const targets = Array.from(document.querySelectorAll(revealSelectors.join(',')));
+
+        // Assign subtle stagger within sibling grids
+        const groupCounters = new WeakMap();
+        targets.forEach((el) => {
+            el.setAttribute('data-reveal', '');
+            const parent = el.parentElement;
+            if (parent) {
+                const count = groupCounters.get(parent) || 0;
+                const delay = Math.min(count, 5) * 55;
+                if (delay > 0) el.style.setProperty('--reveal-delay', `${delay}ms`);
+                groupCounters.set(parent, count + 1);
+            }
+        });
+
+        const io = new IntersectionObserver(
+            (entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-revealed');
+                        io.unobserve(entry.target);
+                    }
+                });
+            },
+            { threshold: 0.08, rootMargin: '0px 0px -36px 0px' }
+        );
+
+        targets.forEach((el) => io.observe(el));
     }
 })();

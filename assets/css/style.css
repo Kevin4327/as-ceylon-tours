@@ -458,6 +458,23 @@ ul, ol {
     height: 100%;
     object-fit: cover;
     object-position: center;
+    transform: scale(1.06);
+    transition: transform 7200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hero-slide.is-active img {
+    transform: scale(1);
+}
+
+.hero-title,
+.hero-subtitle {
+    transition: opacity 280ms var(--ease-out), transform 280ms var(--ease-out);
+}
+
+.hero-title.is-swapping,
+.hero-subtitle.is-swapping {
+    opacity: 0;
+    transform: translateY(8px);
 }
 
 .hero-scrim {
@@ -601,6 +618,13 @@ ul, ol {
     height: 7px;
     border-radius: var(--radius-pill);
     background: var(--color-white);
+    animation: scrollCueGlide 2.2s var(--ease-out) infinite;
+}
+
+@keyframes scrollCueGlide {
+    0%   { transform: translateY(0); opacity: 0.95; }
+    65%  { transform: translateY(11px); opacity: 0.2; }
+    100% { transform: translateY(0); opacity: 0.95; }
 }
 
 /* Subtle Right-Edge Vertical Navigation Tabs (Desktop) */
@@ -2003,10 +2027,48 @@ ul, ol {
     }
 }
 
+/* ==========================================================================
+   SUBTLE EDITORIAL SCROLL REVEALS (Progressive Enhancement)
+   ========================================================================== */
+.has-motion [data-reveal] {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 620ms var(--ease-out), transform 620ms var(--ease-out);
+    transition-delay: var(--reveal-delay, 0ms);
+    will-change: opacity, transform;
+}
+
+.has-motion [data-reveal].is-revealed {
+    opacity: 1;
+    transform: translateY(0);
+    will-change: auto;
+}
+
+.sl-map-panel-media img {
+    transition: opacity 260ms var(--ease-out), transform 500ms var(--ease-out);
+}
+
+.sl-map-panel-media img.is-swapping {
+    opacity: 0.2;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+}
+
 /* Reduced Motion */
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;
+    }
+
+    .has-motion [data-reveal] {
+        opacity: 1 !important;
+        transform: none !important;
+    }
+
+    .hero-slide img {
+        transform: none !important;
     }
 
     *,
