@@ -46,7 +46,7 @@ foreach ($destinationsData as $dSlug => $dest) {
 $firstDest = $mapPayload['bentota'];
 ?>
 
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<link rel="stylesheet" href="<?= e(asset_url('vendor/leaflet/leaflet.css')) ?>">
 
 <section class="page-hero page-hero--photo">
     <div class="page-hero-bg" aria-hidden="true">
@@ -182,4 +182,4 @@ $firstDest = $mapPayload['bentota'];
     </div>
 </section>
 
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
+<script src="<?= e(asset_url('vendor/leaflet/leaflet.js')) ?>" defer></script>

@@ -324,6 +324,7 @@
             if (bounds.length) {
                 leafletMap.fitBounds(bounds, { padding: [36, 36] });
             }
+            window.setTimeout(() => leafletMap.invalidateSize(), 250);
         };
 
         if (typeof window.L !== 'undefined') {
