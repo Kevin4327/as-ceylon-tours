@@ -1139,116 +1139,69 @@ ul, ol {
 }
 
 .sl-map-canvas {
-    background: var(--color-ocean-deep);
+    background: var(--color-sand);
     border-radius: var(--radius-lg);
-    padding: clamp(1rem, 2.5vw, 1.75rem);
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    border: 1px solid var(--color-border);
     box-shadow: var(--shadow-soft);
     overflow: hidden;
+    position: relative;
 }
 
-.sl-map-svg {
+.sl-map-canvas--leaflet {
+    padding: 0;
+    min-height: 460px;
+}
+
+.sl-leaflet-map {
     width: 100%;
-    max-width: 440px;
-    height: auto;
-    display: block;
+    height: 100%;
+    min-height: 460px;
+    z-index: 1;
 }
 
-.sl-map-grid line {
-    stroke: var(--color-white);
-    stroke-opacity: 0.07;
-    stroke-width: 1;
+/* Custom Branded Leaflet Pins */
+.sl-leaflet-pin-wrap {
+    background: transparent;
+    border: 0;
 }
 
-.sl-map-compass {
-    color: var(--color-sand);
+.sl-leaflet-pin {
+    width: 18px;
+    height: 18px;
+    border-radius: var(--radius-pill);
+    background: var(--color-ocean);
+    border: 3px solid var(--color-white);
+    box-shadow: 0 3px 10px rgba(18, 59, 80, 0.42);
+    transition: transform var(--dur-fast) var(--ease-out), background-color var(--dur-fast) var(--ease-out);
 }
 
-.sl-map-ocean-label {
-    font-family: var(--font-display);
-    font-style: italic;
-    font-size: 14px;
-    fill: var(--color-sand);
-    fill-opacity: 0.42;
+.sl-leaflet-pin--home {
+    width: 22px;
+    height: 22px;
+    background: var(--color-teal);
+    border-width: 3px;
 }
 
-.sl-map-island-halo {
-    fill: none;
-    stroke: var(--color-teal);
-    stroke-width: 10;
-    stroke-opacity: 0.22;
-    stroke-linejoin: round;
+.sl-leaflet-pin.is-active {
+    background: var(--color-teal);
+    transform: scale(1.3);
+    box-shadow: 0 0 0 6px rgba(22, 125, 131, 0.28), 0 4px 12px rgba(18, 59, 80, 0.45);
 }
 
-.sl-map-island {
-    fill: var(--color-sand);
-    stroke: var(--color-teal);
-    stroke-width: 2;
-    stroke-linejoin: round;
-}
-
-.sl-map-routes path {
-    fill: none;
-    stroke: var(--color-ocean);
-    stroke-width: 1.4;
-    stroke-dasharray: 4 4;
-    stroke-opacity: 0.4;
-}
-
-.sl-map-pin {
-    cursor: pointer;
-    outline: none;
-}
-
-.sl-map-pin-hit {
-    fill: transparent;
-}
-
-.sl-map-pin-ring {
-    fill: var(--color-teal);
-    fill-opacity: 0.2;
-    stroke: var(--color-teal);
-    stroke-width: 1.5;
-    transition: fill-opacity var(--dur-fast) var(--ease-out), stroke var(--dur-fast) var(--ease-out);
-}
-
-.sl-map-pin-dot {
-    fill: var(--color-ocean);
-    stroke: var(--color-white);
-    stroke-width: 1.8;
-    transition: fill var(--dur-fast) var(--ease-out);
-}
-
-.sl-map-pin-label {
+.sl-leaflet-tooltip {
     font-family: var(--font-body);
-    font-size: 11px;
+    font-size: 0.78rem;
     font-weight: 600;
-    fill: var(--color-white);
-    paint-order: stroke;
-    stroke: var(--color-ocean-deep);
-    stroke-width: 3.5px;
-    stroke-linejoin: round;
-    pointer-events: none;
+    color: var(--color-ocean);
+    background: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-pill);
+    padding: 0.22rem 0.65rem;
+    box-shadow: var(--shadow-soft);
 }
 
-.sl-map-pin:hover .sl-map-pin-dot,
-.sl-map-pin:focus-visible .sl-map-pin-dot,
-.sl-map-pin.is-active .sl-map-pin-dot {
-    fill: var(--color-teal);
-}
-
-.sl-map-pin.is-active .sl-map-pin-ring {
-    fill: var(--color-teal);
-    fill-opacity: 0.42;
-    stroke: var(--color-white);
-    stroke-width: 2;
-}
-
-.sl-map-pin:focus-visible .sl-map-pin-ring {
-    stroke: var(--color-white);
-    stroke-width: 2.5;
+.sl-leaflet-tooltip::before {
+    display: none;
 }
 
 .sl-map-panel {

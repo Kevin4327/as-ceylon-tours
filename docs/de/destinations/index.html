@@ -203,6 +203,8 @@
 
 <main id="main-content">
 
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+
 <section class="page-hero page-hero--photo">
     <div class="page-hero-bg" aria-hidden="true">
         <picture><source srcset="/as-ceylon-tours/assets/images/editorial/tour-sigiriya.webp" type="image/webp" sizes="100vw"><img src="/as-ceylon-tours/assets/images/editorial/tour-sigiriya.jpg" alt="Reiseziele in Sri Lanka" loading="eager" decoding="sync" fetchpriority="high"></picture>    </div>
@@ -218,7 +220,7 @@
     </div>
 </section>
 
-<!-- Interactive Sri Lanka Map Section -->
+<!-- Interactive Real Sri Lanka Map (Leaflet + CartoDB Voyager) -->
 <section class="section section--warm" data-sl-map-root>
     <div class="container">
         <div class="section-header">
@@ -229,208 +231,8 @@
         </div>
 
         <div class="sl-map-layout">
-            <div class="sl-map-canvas">
-                <svg class="sl-map-svg" viewBox="0 0 420 600" role="img" aria-label="Map of Sri Lanka showing A S Ceylon Tours destinations">
-                    <!-- Subtle ocean latitude/longitude grid lines -->
-                    <g class="sl-map-grid" aria-hidden="true">
-                        <line x1="0" y1="150" x2="420" y2="150"/>
-                        <line x1="0" y1="300" x2="420" y2="300"/>
-                        <line x1="0" y1="450" x2="420" y2="450"/>
-                        <line x1="140" y1="0" x2="140" y2="600"/>
-                        <line x1="280" y1="0" x2="280" y2="600"/>
-                    </g>
-
-                    <!-- Compass rose (top right) -->
-                    <g class="sl-map-compass" transform="translate(362, 58)" aria-hidden="true">
-                        <circle cx="0" cy="0" r="22" fill="none" stroke="currentColor" stroke-width="1" stroke-opacity="0.35"/>
-                        <path d="M0 -18 L4 -4 L0 -7 L-4 -4 Z" fill="currentColor"/>
-                        <path d="M0 18 L3 5 L0 8 L-3 5 Z" fill="currentColor" fill-opacity="0.4"/>
-                        <line x1="-14" y1="0" x2="14" y2="0" stroke="currentColor" stroke-width="0.9" stroke-opacity="0.4"/>
-                        <text x="0" y="-25" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor">N</text>
-                    </g>
-
-                    <!-- Ocean watermark -->
-                    <text class="sl-map-ocean-label" x="30" y="575" aria-hidden="true">Indischer Ozean</text>
-
-                    <!-- Authentic Sri Lanka Island Coastline Silhouette (projected lat/lon) -->
-                    <path class="sl-map-island-halo" d="M 136 42 L 154 44 L 172 52 L 176 66 L 160 72 L 168 88 L 195 112 L 222 142 L 246 172 L 269 196 L 274 214 L 296 244 L 320 278 L 340 318 L 352 356 L 354 396 L 348 438 L 336 472 L 315 504 L 285 524 L 248 538 L 210 550 L 176 554 L 146 548 L 126 534 L 112 512 L 103 486 L 97 454 L 91 424 L 88 394 L 87 362 L 84 328 L 86 296 L 93 266 L 100 236 L 105 204 L 110 174 L 112 146 L 104 126 L 118 112 L 128 96 L 122 82 L 108 68 L 116 52 Z"/>
-                    <path class="sl-map-island" d="M 136 42 L 154 44 L 172 52 L 176 66 L 160 72 L 168 88 L 195 112 L 222 142 L 246 172 L 269 196 L 274 214 L 296 244 L 320 278 L 340 318 L 352 356 L 354 396 L 348 438 L 336 472 L 315 504 L 285 524 L 248 538 L 210 550 L 176 554 L 146 548 L 126 534 L 112 512 L 103 486 L 97 454 L 91 424 L 88 394 L 87 362 L 84 328 L 86 296 L 93 266 L 100 236 L 105 204 L 110 174 L 112 146 L 104 126 L 118 112 L 128 96 L 122 82 L 108 68 L 116 52 Z"/>
-
-                    <!-- Subtle dotted excursion routes from Bentota (105, 489) -->
-                    <g class="sl-map-routes" aria-hidden="true">
-                        <path d="M 105 489 Q 120 520 135 540"/>
-                        <path d="M 105 489 Q 168 480 226 487 Q 270 490 311 496"/>
-                        <path d="M 105 489 Q 140 435 192 376 Q 212 396 247 431"/>
-                        <path d="M 192 376 Q 190 335 193 302 L 208 289"/>
-                    </g>
-
-                    <!-- Interactive Destination Pins -->
-                                            <g class="sl-map-pin is-home is-active"
-                           tabindex="0"
-                           role="button"
-                           aria-label="Bentota"
-                           aria-pressed="true"
-                           data-map-pin="bentota">
-                            <circle class="sl-map-pin-hit" cx="105" cy="489" r="15"/>
-                            <circle class="sl-map-pin-ring" cx="105" cy="489" r="10"/>
-                            <circle class="sl-map-pin-dot" cx="105" cy="489" r="5.5"/>
-                            <text class="sl-map-pin-label"
-                                  x="92"
-                                  y="486"
-                                  text-anchor="end">
-                                Bentota                            </text>
-                        </g>
-                                            <g class="sl-map-pin"
-                           tabindex="0"
-                           role="button"
-                           aria-label="Hikkaduwa"
-                           aria-pressed="false"
-                           data-map-pin="hikkaduwa">
-                            <circle class="sl-map-pin-hit" cx="118" cy="526" r="15"/>
-                            <circle class="sl-map-pin-ring" cx="118" cy="526" r="8"/>
-                            <circle class="sl-map-pin-dot" cx="118" cy="526" r="4.5"/>
-                            <text class="sl-map-pin-label"
-                                  x="104"
-                                  y="526"
-                                  text-anchor="end">
-                                Hikkaduwa                            </text>
-                        </g>
-                                            <g class="sl-map-pin"
-                           tabindex="0"
-                           role="button"
-                           aria-label="Galle"
-                           aria-pressed="false"
-                           data-map-pin="galle">
-                            <circle class="sl-map-pin-hit" cx="135" cy="540" r="15"/>
-                            <circle class="sl-map-pin-ring" cx="135" cy="540" r="8"/>
-                            <circle class="sl-map-pin-dot" cx="135" cy="540" r="4.5"/>
-                            <text class="sl-map-pin-label"
-                                  x="135"
-                                  y="560"
-                                  text-anchor="middle">
-                                Galle                            </text>
-                        </g>
-                                            <g class="sl-map-pin"
-                           tabindex="0"
-                           role="button"
-                           aria-label="Sinharaja"
-                           aria-pressed="false"
-                           data-map-pin="sinharaja">
-                            <circle class="sl-map-pin-hit" cx="167" cy="491" r="15"/>
-                            <circle class="sl-map-pin-ring" cx="167" cy="491" r="8"/>
-                            <circle class="sl-map-pin-dot" cx="167" cy="491" r="4.5"/>
-                            <text class="sl-map-pin-label"
-                                  x="167"
-                                  y="510"
-                                  text-anchor="middle">
-                                Sinharaja                            </text>
-                        </g>
-                                            <g class="sl-map-pin"
-                           tabindex="0"
-                           role="button"
-                           aria-label="Udawalawe"
-                           aria-pressed="false"
-                           data-map-pin="udawalawe">
-                            <circle class="sl-map-pin-hit" cx="226" cy="487" r="15"/>
-                            <circle class="sl-map-pin-ring" cx="226" cy="487" r="8"/>
-                            <circle class="sl-map-pin-dot" cx="226" cy="487" r="4.5"/>
-                            <text class="sl-map-pin-label"
-                                  x="226"
-                                  y="506"
-                                  text-anchor="middle">
-                                Udawalawe                            </text>
-                        </g>
-                                            <g class="sl-map-pin"
-                           tabindex="0"
-                           role="button"
-                           aria-label="Yala"
-                           aria-pressed="false"
-                           data-map-pin="yala">
-                            <circle class="sl-map-pin-hit" cx="311" cy="496" r="15"/>
-                            <circle class="sl-map-pin-ring" cx="311" cy="496" r="8"/>
-                            <circle class="sl-map-pin-dot" cx="311" cy="496" r="4.5"/>
-                            <text class="sl-map-pin-label"
-                                  x="324"
-                                  y="500"
-                                  text-anchor="start">
-                                Yala                            </text>
-                        </g>
-                                            <g class="sl-map-pin"
-                           tabindex="0"
-                           role="button"
-                           aria-label="Ella"
-                           aria-pressed="false"
-                           data-map-pin="ella">
-                            <circle class="sl-map-pin-hit" cx="247" cy="431" r="15"/>
-                            <circle class="sl-map-pin-ring" cx="247" cy="431" r="8"/>
-                            <circle class="sl-map-pin-dot" cx="247" cy="431" r="4.5"/>
-                            <text class="sl-map-pin-label"
-                                  x="260"
-                                  y="435"
-                                  text-anchor="start">
-                                Ella                            </text>
-                        </g>
-                                            <g class="sl-map-pin"
-                           tabindex="0"
-                           role="button"
-                           aria-label="Nuwara Eliya"
-                           aria-pressed="false"
-                           data-map-pin="nuwara-eliya">
-                            <circle class="sl-map-pin-hit" cx="211" cy="418" r="15"/>
-                            <circle class="sl-map-pin-ring" cx="211" cy="418" r="8"/>
-                            <circle class="sl-map-pin-dot" cx="211" cy="418" r="4.5"/>
-                            <text class="sl-map-pin-label"
-                                  x="198"
-                                  y="420"
-                                  text-anchor="end">
-                                Nuwara Eliya                            </text>
-                        </g>
-                                            <g class="sl-map-pin"
-                           tabindex="0"
-                           role="button"
-                           aria-label="Kandy"
-                           aria-pressed="false"
-                           data-map-pin="kandy">
-                            <circle class="sl-map-pin-hit" cx="192" cy="376" r="15"/>
-                            <circle class="sl-map-pin-ring" cx="192" cy="376" r="8"/>
-                            <circle class="sl-map-pin-dot" cx="192" cy="376" r="4.5"/>
-                            <text class="sl-map-pin-label"
-                                  x="178"
-                                  y="379"
-                                  text-anchor="end">
-                                Kandy                            </text>
-                        </g>
-                                            <g class="sl-map-pin"
-                           tabindex="0"
-                           role="button"
-                           aria-label="Dambulla"
-                           aria-pressed="false"
-                           data-map-pin="dambulla">
-                            <circle class="sl-map-pin-hit" cx="193" cy="302" r="15"/>
-                            <circle class="sl-map-pin-ring" cx="193" cy="302" r="8"/>
-                            <circle class="sl-map-pin-dot" cx="193" cy="302" r="4.5"/>
-                            <text class="sl-map-pin-label"
-                                  x="179"
-                                  y="306"
-                                  text-anchor="end">
-                                Dambulla                            </text>
-                        </g>
-                                            <g class="sl-map-pin"
-                           tabindex="0"
-                           role="button"
-                           aria-label="Sigiriya"
-                           aria-pressed="false"
-                           data-map-pin="sigiriya">
-                            <circle class="sl-map-pin-hit" cx="208" cy="289" r="15"/>
-                            <circle class="sl-map-pin-ring" cx="208" cy="289" r="8"/>
-                            <circle class="sl-map-pin-dot" cx="208" cy="289" r="4.5"/>
-                            <text class="sl-map-pin-label"
-                                  x="222"
-                                  y="292"
-                                  text-anchor="start">
-                                Sigiriya                            </text>
-                        </g>
-                                    </svg>
+            <div class="sl-map-canvas sl-map-canvas--leaflet">
+                <div id="sl-leaflet-map" class="sl-leaflet-map" role="region" aria-label="Interactive map of Sri Lanka showing A S Ceylon Tours destinations"></div>
             </div>
 
             <!-- Live Destination Spotlight Panel -->
@@ -466,7 +268,7 @@
             </div>
         </div>
 
-        <!-- Quick Destination Pills for fast mobile/keyboard selection -->
+        <!-- Quick Destination Pills -->
         <div class="sl-map-pills" role="tablist" aria-label="Sri Lanka destinations">
                             <button class="filter-btn is-active"
                         type="button"
@@ -525,7 +327,7 @@
                     Sinharaja                </button>
                     </div>
 
-        <script type="application/json" data-sl-map-json>{"bentota":{"slug":"bentota","name":"Bentota","intro":"Unsere Heimat an der Südwestküste Sri Lankas – bekannt für goldene Strände, geschützte Lagunen, Mangrovenflüsse und Angeltouren.","image":"/as-ceylon-tours/assets/images/editorial/hero-bentota-coast.jpg","isHome":true,"tours":[{"title":"Bentota Fluss-Safari","url":"/as-ceylon-tours/de/tours/bentota-river-safari"},{"title":"Hochseeangeln in Bentota","url":"/as-ceylon-tours/de/tours/sea-fishing"},{"title":"Flussangeln in Bentota","url":"/as-ceylon-tours/de/tours/river-fishing"},{"title":"Besuch einer Schildkrötenstation","url":"/as-ceylon-tours/de/tours/turtle-hatchery"},{"title":"Wassersport in Bentota","url":"/as-ceylon-tours/de/tours/water-sports"}],"waUrl":"https://wa.me/94771602820?text=Hallo%20A%20S%20Ceylon%20Tours%2C%20ich%20interessiere%20mich%20f%C3%BCr%20die%20Tour%20%22Bentota%22.%20K%C3%B6nnten%20Sie%20mir%20bitte%20weitere%20Informationen%20senden%3F"},"galle":{"slug":"galle","name":"Galle","intro":"Historische Küstenstadt mit UNESCO-Weltkulturerbe Galle Fort, alten Festungsmauern, Leuchtturm und charmanten Gassen.","image":"/as-ceylon-tours/assets/images/editorial/tour-galle-fort.jpg","isHome":false,"tours":[{"title":"Ausflug nach Galle Fort","url":"/as-ceylon-tours/de/tours/galle-fort"}],"waUrl":"https://wa.me/94771602820?text=Hallo%20A%20S%20Ceylon%20Tours%2C%20ich%20interessiere%20mich%20f%C3%BCr%20die%20Tour%20%22Galle%22.%20K%C3%B6nnten%20Sie%20mir%20bitte%20weitere%20Informationen%20senden%3F"},"hikkaduwa":{"slug":"hikkaduwa","name":"Hikkaduwa","intro":"Lebendiger Küstenort südlich von Bentota, beliebt für klares Meerwasser, Korallenriffe und Schnorchel-Erlebnisse.","image":"/as-ceylon-tours/assets/images/editorial/tour-hikkaduwa-snorkel.jpg","isHome":false,"tours":[{"title":"Schnorcheln in Hikkaduwa","url":"/as-ceylon-tours/de/tours/hikkaduwa-snorkeling"},{"title":"Besuch einer Schildkrötenstation","url":"/as-ceylon-tours/de/tours/turtle-hatchery"}],"waUrl":"https://wa.me/94771602820?text=Hallo%20A%20S%20Ceylon%20Tours%2C%20ich%20interessiere%20mich%20f%C3%BCr%20die%20Tour%20%22Hikkaduwa%22.%20K%C3%B6nnten%20Sie%20mir%20bitte%20weitere%20Informationen%20senden%3F"},"yala":{"slug":"yala","name":"Yala","intro":"Sri Lankas bekanntes Wildschutzgebiet im Südosten mit Trockenwäldern, Lagunen und abwechslungsreicher Tierwelt.","image":"/as-ceylon-tours/assets/images/editorial/tour-yala-safari.jpg","isHome":false,"tours":[{"title":"Yala-Nationalpark Safari","url":"/as-ceylon-tours/de/tours/yala-national-park"}],"waUrl":"https://wa.me/94771602820?text=Hallo%20A%20S%20Ceylon%20Tours%2C%20ich%20interessiere%20mich%20f%C3%BCr%20die%20Tour%20%22Yala%22.%20K%C3%B6nnten%20Sie%20mir%20bitte%20weitere%20Informationen%20senden%3F"},"udawalawe":{"slug":"udawalawe","name":"Udawalawe","intro":"Weite Graslandschaften und ein großer Stausee am Rand des Hochlands – berühmt für wilde Elefantenherden.","image":"/as-ceylon-tours/assets/images/real/safari-jeep-guests.jpg","isHome":false,"tours":[{"title":"Udawalawe-Nationalpark Safari","url":"/as-ceylon-tours/de/tours/udawalawe-national-park"}],"waUrl":"https://wa.me/94771602820?text=Hallo%20A%20S%20Ceylon%20Tours%2C%20ich%20interessiere%20mich%20f%C3%BCr%20die%20Tour%20%22Udawalawe%22.%20K%C3%B6nnten%20Sie%20mir%20bitte%20weitere%20Informationen%20senden%3F"},"kandy":{"slug":"kandy","name":"Kandy","intro":"Die historische Königsstadt rund um den Kandy-See – Heimat des berühmten Tempels des Heiligen Zahns.","image":"/as-ceylon-tours/assets/images/editorial/tour-kandy.jpg","isHome":false,"tours":[{"title":"Kulturausflug nach Kandy","url":"/as-ceylon-tours/de/tours/kandy"}],"waUrl":"https://wa.me/94771602820?text=Hallo%20A%20S%20Ceylon%20Tours%2C%20ich%20interessiere%20mich%20f%C3%BCr%20die%20Tour%20%22Kandy%22.%20K%C3%B6nnten%20Sie%20mir%20bitte%20weitere%20Informationen%20senden%3F"},"dambulla":{"slug":"dambulla","name":"Dambulla","intro":"Jahrhundertealte Felsenhöhlentempel und buddhistische Wandmalereien im kulturellen Dreieck Sri Lankas.","image":"/as-ceylon-tours/assets/images/editorial/tour-dambulla.jpg","isHome":false,"tours":[{"title":"Höhlentempel von Dambulla","url":"/as-ceylon-tours/de/tours/dambulla"},{"title":"Felsenfestung Sigiriya","url":"/as-ceylon-tours/de/tours/sigiriya"}],"waUrl":"https://wa.me/94771602820?text=Hallo%20A%20S%20Ceylon%20Tours%2C%20ich%20interessiere%20mich%20f%C3%BCr%20die%20Tour%20%22Dambulla%22.%20K%C3%B6nnten%20Sie%20mir%20bitte%20weitere%20Informationen%20senden%3F"},"sigiriya":{"slug":"sigiriya","name":"Sigiriya","intro":"Die ikonische UNESCO-Felsenfestung über historischen Wassergärten und weiten grünen Wäldern.","image":"/as-ceylon-tours/assets/images/editorial/tour-sigiriya.jpg","isHome":false,"tours":[{"title":"Felsenfestung Sigiriya","url":"/as-ceylon-tours/de/tours/sigiriya"},{"title":"Höhlentempel von Dambulla","url":"/as-ceylon-tours/de/tours/dambulla"}],"waUrl":"https://wa.me/94771602820?text=Hallo%20A%20S%20Ceylon%20Tours%2C%20ich%20interessiere%20mich%20f%C3%BCr%20die%20Tour%20%22Sigiriya%22.%20K%C3%B6nnten%20Sie%20mir%20bitte%20weitere%20Informationen%20senden%3F"},"nuwara-eliya":{"slug":"nuwara-eliya","name":"Nuwara Eliya","intro":"Kühle Hochlandtäler voller Ceylon-Teeplantagen, nebelverhangener Berge und rauschender Wasserfälle.","image":"/as-ceylon-tours/assets/images/editorial/tour-kandy.jpg","isHome":false,"tours":[{"title":"Hochland von Nuwara Eliya","url":"/as-ceylon-tours/de/tours/nuwara-eliya"},{"title":"Hochland von Ella","url":"/as-ceylon-tours/de/tours/ella"}],"waUrl":"https://wa.me/94771602820?text=Hallo%20A%20S%20Ceylon%20Tours%2C%20ich%20interessiere%20mich%20f%C3%BCr%20die%20Tour%20%22Nuwara%20Eliya%22.%20K%C3%B6nnten%20Sie%20mir%20bitte%20weitere%20Informationen%20senden%3F"},"ella":{"slug":"ella","name":"Ella","intro":"Beliebter Hochlandort mit eindrucksvollen Bergpanoramen, grünen Hängen und Wasserfällen.","image":"/as-ceylon-tours/assets/images/editorial/tour-ella.jpg","isHome":false,"tours":[{"title":"Hochland von Ella","url":"/as-ceylon-tours/de/tours/ella"},{"title":"Hochland von Nuwara Eliya","url":"/as-ceylon-tours/de/tours/nuwara-eliya"}],"waUrl":"https://wa.me/94771602820?text=Hallo%20A%20S%20Ceylon%20Tours%2C%20ich%20interessiere%20mich%20f%C3%BCr%20die%20Tour%20%22Ella%22.%20K%C3%B6nnten%20Sie%20mir%20bitte%20weitere%20Informationen%20senden%3F"},"sinharaja":{"slug":"sinharaja","name":"Sinharaja","intro":"UNESCO-Biosphärenreservat mit dichtem Tiefland-Regenwald, klaren Bächen und seltener Tier- und Pflanzenwelt.","image":"/as-ceylon-tours/assets/images/editorial/tour-sinharaja.jpg","isHome":false,"tours":[{"title":"Sinharaja-Regenwald","url":"/as-ceylon-tours/de/tours/sinharaja-rain-forest"}],"waUrl":"https://wa.me/94771602820?text=Hallo%20A%20S%20Ceylon%20Tours%2C%20ich%20interessiere%20mich%20f%C3%BCr%20die%20Tour%20%22Sinharaja%22.%20K%C3%B6nnten%20Sie%20mir%20bitte%20weitere%20Informationen%20senden%3F"}}</script>
+        <script type="application/json" data-sl-map-json>{"bentota":{"slug":"bentota","name":"Bentota","intro":"Unsere Heimat an der Südwestküste Sri Lankas – bekannt für goldene Strände, geschützte Lagunen, Mangrovenflüsse und Angeltouren.","image":"/as-ceylon-tours/assets/images/editorial/hero-bentota-coast.jpg","lat":6.4211,"lng":79.9988,"isHome":true,"homeLabel":"Standort","tours":[{"title":"Bentota Fluss-Safari","url":"/as-ceylon-tours/de/tours/bentota-river-safari"},{"title":"Hochseeangeln in Bentota","url":"/as-ceylon-tours/de/tours/sea-fishing"},{"title":"Flussangeln in Bentota","url":"/as-ceylon-tours/de/tours/river-fishing"},{"title":"Besuch einer Schildkrötenstation","url":"/as-ceylon-tours/de/tours/turtle-hatchery"},{"title":"Wassersport in Bentota","url":"/as-ceylon-tours/de/tours/water-sports"}],"waUrl":"https://wa.me/94771602820?text=Hallo%20A%20S%20Ceylon%20Tours%2C%20ich%20interessiere%20mich%20f%C3%BCr%20die%20Tour%20%22Bentota%22.%20K%C3%B6nnten%20Sie%20mir%20bitte%20weitere%20Informationen%20senden%3F"},"galle":{"slug":"galle","name":"Galle","intro":"Historische Küstenstadt mit UNESCO-Weltkulturerbe Galle Fort, alten Festungsmauern, Leuchtturm und charmanten Gassen.","image":"/as-ceylon-tours/assets/images/editorial/tour-galle-fort.jpg","lat":6.0329,"lng":80.2168,"isHome":false,"homeLabel":"Standort","tours":[{"title":"Ausflug nach Galle Fort","url":"/as-ceylon-tours/de/tours/galle-fort"}],"waUrl":"https://wa.me/94771602820?text=Hallo%20A%20S%20Ceylon%20Tours%2C%20ich%20interessiere%20mich%20f%C3%BCr%20die%20Tour%20%22Galle%22.%20K%C3%B6nnten%20Sie%20mir%20bitte%20weitere%20Informationen%20senden%3F"},"hikkaduwa":{"slug":"hikkaduwa","name":"Hikkaduwa","intro":"Lebendiger Küstenort südlich von Bentota, beliebt für klares Meerwasser, Korallenriffe und Schnorchel-Erlebnisse.","image":"/as-ceylon-tours/assets/images/editorial/tour-hikkaduwa-snorkel.jpg","lat":6.1395,"lng":80.1063,"isHome":false,"homeLabel":"Standort","tours":[{"title":"Schnorcheln in Hikkaduwa","url":"/as-ceylon-tours/de/tours/hikkaduwa-snorkeling"},{"title":"Besuch einer Schildkrötenstation","url":"/as-ceylon-tours/de/tours/turtle-hatchery"}],"waUrl":"https://wa.me/94771602820?text=Hallo%20A%20S%20Ceylon%20Tours%2C%20ich%20interessiere%20mich%20f%C3%BCr%20die%20Tour%20%22Hikkaduwa%22.%20K%C3%B6nnten%20Sie%20mir%20bitte%20weitere%20Informationen%20senden%3F"},"yala":{"slug":"yala","name":"Yala","intro":"Sri Lankas bekanntes Wildschutzgebiet im Südosten mit Trockenwäldern, Lagunen und abwechslungsreicher Tierwelt.","image":"/as-ceylon-tours/assets/images/editorial/tour-yala-safari.jpg","lat":6.3728,"lng":81.5169,"isHome":false,"homeLabel":"Standort","tours":[{"title":"Yala-Nationalpark Safari","url":"/as-ceylon-tours/de/tours/yala-national-park"}],"waUrl":"https://wa.me/94771602820?text=Hallo%20A%20S%20Ceylon%20Tours%2C%20ich%20interessiere%20mich%20f%C3%BCr%20die%20Tour%20%22Yala%22.%20K%C3%B6nnten%20Sie%20mir%20bitte%20weitere%20Informationen%20senden%3F"},"udawalawe":{"slug":"udawalawe","name":"Udawalawe","intro":"Weite Graslandschaften und ein großer Stausee am Rand des Hochlands – berühmt für wilde Elefantenherden.","image":"/as-ceylon-tours/assets/images/real/safari-jeep-guests.jpg","lat":6.4746,"lng":80.8987,"isHome":false,"homeLabel":"Standort","tours":[{"title":"Udawalawe-Nationalpark Safari","url":"/as-ceylon-tours/de/tours/udawalawe-national-park"}],"waUrl":"https://wa.me/94771602820?text=Hallo%20A%20S%20Ceylon%20Tours%2C%20ich%20interessiere%20mich%20f%C3%BCr%20die%20Tour%20%22Udawalawe%22.%20K%C3%B6nnten%20Sie%20mir%20bitte%20weitere%20Informationen%20senden%3F"},"kandy":{"slug":"kandy","name":"Kandy","intro":"Die historische Königsstadt rund um den Kandy-See – Heimat des berühmten Tempels des Heiligen Zahns.","image":"/as-ceylon-tours/assets/images/editorial/tour-kandy.jpg","lat":7.2906,"lng":80.6337,"isHome":false,"homeLabel":"Standort","tours":[{"title":"Kulturausflug nach Kandy","url":"/as-ceylon-tours/de/tours/kandy"}],"waUrl":"https://wa.me/94771602820?text=Hallo%20A%20S%20Ceylon%20Tours%2C%20ich%20interessiere%20mich%20f%C3%BCr%20die%20Tour%20%22Kandy%22.%20K%C3%B6nnten%20Sie%20mir%20bitte%20weitere%20Informationen%20senden%3F"},"dambulla":{"slug":"dambulla","name":"Dambulla","intro":"Jahrhundertealte Felsenhöhlentempel und buddhistische Wandmalereien im kulturellen Dreieck Sri Lankas.","image":"/as-ceylon-tours/assets/images/editorial/tour-dambulla.jpg","lat":7.8567,"lng":80.6492,"isHome":false,"homeLabel":"Standort","tours":[{"title":"Höhlentempel von Dambulla","url":"/as-ceylon-tours/de/tours/dambulla"},{"title":"Felsenfestung Sigiriya","url":"/as-ceylon-tours/de/tours/sigiriya"}],"waUrl":"https://wa.me/94771602820?text=Hallo%20A%20S%20Ceylon%20Tours%2C%20ich%20interessiere%20mich%20f%C3%BCr%20die%20Tour%20%22Dambulla%22.%20K%C3%B6nnten%20Sie%20mir%20bitte%20weitere%20Informationen%20senden%3F"},"sigiriya":{"slug":"sigiriya","name":"Sigiriya","intro":"Die ikonische UNESCO-Felsenfestung über historischen Wassergärten und weiten grünen Wäldern.","image":"/as-ceylon-tours/assets/images/editorial/tour-sigiriya.jpg","lat":7.957,"lng":80.7603,"isHome":false,"homeLabel":"Standort","tours":[{"title":"Felsenfestung Sigiriya","url":"/as-ceylon-tours/de/tours/sigiriya"},{"title":"Höhlentempel von Dambulla","url":"/as-ceylon-tours/de/tours/dambulla"}],"waUrl":"https://wa.me/94771602820?text=Hallo%20A%20S%20Ceylon%20Tours%2C%20ich%20interessiere%20mich%20f%C3%BCr%20die%20Tour%20%22Sigiriya%22.%20K%C3%B6nnten%20Sie%20mir%20bitte%20weitere%20Informationen%20senden%3F"},"nuwara-eliya":{"slug":"nuwara-eliya","name":"Nuwara Eliya","intro":"Kühle Hochlandtäler voller Ceylon-Teeplantagen, nebelverhangener Berge und rauschender Wasserfälle.","image":"/as-ceylon-tours/assets/images/editorial/tour-kandy.jpg","lat":6.9497,"lng":80.7891,"isHome":false,"homeLabel":"Standort","tours":[{"title":"Hochland von Nuwara Eliya","url":"/as-ceylon-tours/de/tours/nuwara-eliya"},{"title":"Hochland von Ella","url":"/as-ceylon-tours/de/tours/ella"}],"waUrl":"https://wa.me/94771602820?text=Hallo%20A%20S%20Ceylon%20Tours%2C%20ich%20interessiere%20mich%20f%C3%BCr%20die%20Tour%20%22Nuwara%20Eliya%22.%20K%C3%B6nnten%20Sie%20mir%20bitte%20weitere%20Informationen%20senden%3F"},"ella":{"slug":"ella","name":"Ella","intro":"Beliebter Hochlandort mit eindrucksvollen Bergpanoramen, grünen Hängen und Wasserfällen.","image":"/as-ceylon-tours/assets/images/editorial/tour-ella.jpg","lat":6.8667,"lng":81.0466,"isHome":false,"homeLabel":"Standort","tours":[{"title":"Hochland von Ella","url":"/as-ceylon-tours/de/tours/ella"},{"title":"Hochland von Nuwara Eliya","url":"/as-ceylon-tours/de/tours/nuwara-eliya"}],"waUrl":"https://wa.me/94771602820?text=Hallo%20A%20S%20Ceylon%20Tours%2C%20ich%20interessiere%20mich%20f%C3%BCr%20die%20Tour%20%22Ella%22.%20K%C3%B6nnten%20Sie%20mir%20bitte%20weitere%20Informationen%20senden%3F"},"sinharaja":{"slug":"sinharaja","name":"Sinharaja","intro":"UNESCO-Biosphärenreservat mit dichtem Tiefland-Regenwald, klaren Bächen und seltener Tier- und Pflanzenwelt.","image":"/as-ceylon-tours/assets/images/editorial/tour-sinharaja.jpg","lat":6.4056,"lng":80.46,"isHome":false,"homeLabel":"Standort","tours":[{"title":"Sinharaja-Regenwald","url":"/as-ceylon-tours/de/tours/sinharaja-rain-forest"}],"waUrl":"https://wa.me/94771602820?text=Hallo%20A%20S%20Ceylon%20Tours%2C%20ich%20interessiere%20mich%20f%C3%BCr%20die%20Tour%20%22Sinharaja%22.%20K%C3%B6nnten%20Sie%20mir%20bitte%20weitere%20Informationen%20senden%3F"}}</script>
     </div>
 </section>
 
@@ -717,6 +519,8 @@
         </div>
     </div>
 </section>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
 </main>
 
 <footer class="site-footer">

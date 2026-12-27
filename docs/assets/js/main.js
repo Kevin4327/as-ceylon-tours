@@ -190,11 +190,10 @@
         });
     }
 
-    // 7. Interactive Sri Lanka Destinations Map
+    // 7. Interactive Real Sri Lanka Destinations Map (Leaflet + CartoDB Voyager)
     const mapRoot = document.querySelector('[data-sl-map-root]');
     if (mapRoot) {
         const jsonEl = mapRoot.querySelector('[data-sl-map-json]');
-        const pins = Array.from(mapRoot.querySelectorAll('[data-map-pin]'));
         const pills = Array.from(mapRoot.querySelectorAll('[data-map-pill]'));
         const imgEl = mapRoot.querySelector('[data-map-img]');
         const titleEl = mapRoot.querySelector('[data-map-title]');
@@ -203,6 +202,7 @@
         const toursEl = mapRoot.querySelector('[data-map-tours]');
         const waEl = mapRoot.querySelector('[data-map-wa]');
         const jumpEl = mapRoot.querySelector('[data-map-jump]');
+        const mapEl = document.getElementById('sl-leaflet-map');
 
         let data = {};
         try {
@@ -211,21 +211,29 @@
             data = {};
         }
 
-        const selectDestination = (slug) => {
+        const markers = {};
+        let leafletMap = null;
+
+        const updateSpotlight = (slug, panMap = false) => {
             const item = data[slug];
             if (!item) return;
-
-            pins.forEach((pin) => {
-                const active = pin.getAttribute('data-map-pin') === slug;
-                pin.classList.toggle('is-active', active);
-                pin.setAttribute('aria-pressed', active ? 'true' : 'false');
-            });
 
             pills.forEach((pill) => {
                 const active = pill.getAttribute('data-map-pill') === slug;
                 pill.classList.toggle('is-active', active);
                 pill.setAttribute('aria-pressed', active ? 'true' : 'false');
             });
+
+            Object.keys(markers).forEach((key) => {
+                const el = markers[key].getElement();
+                if (!el) return;
+                const dot = el.querySelector('.sl-leaflet-pin');
+                if (dot) dot.classList.toggle('is-active', key === slug);
+            });
+
+            if (panMap && leafletMap) {
+                leafletMap.panTo([item.lat, item.lng], { animate: true, duration: 0.5 });
+            }
 
             if (imgEl) {
                 imgEl.src = item.image;
@@ -249,20 +257,79 @@
             }
         };
 
-        pins.forEach((pin) => {
-            const slug = pin.getAttribute('data-map-pin');
-            pin.addEventListener('click', () => selectDestination(slug));
-            pin.addEventListener('keydown', (e) => {
-                if (e.key === 'Enter' || e.key === ' ') {
-                    e.preventDefault();
-                    selectDestination(slug);
-                }
-            });
-        });
-
         pills.forEach((pill) => {
             const slug = pill.getAttribute('data-map-pill');
-            pill.addEventListener('click', () => selectDestination(slug));
+            pill.addEventListener('click', () => updateSpotlight(slug, true));
         });
+
+        const initLeaflet = () => {
+            if (!mapEl || typeof window.L === 'undefined') return;
+            const L = window.L;
+
+            leafletMap = L.map(mapEl, {
+                center: [7.05, 80.72],
+                zoom: 8,
+                minZoom: 7,
+                maxZoom: 12,
+                scrollWheelZoom: false,
+            });
+
+            L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
+                attribution: '&copy; OpenStreetMap &copy; CARTO',
+                subdomains: 'abcd',
+                maxZoom: 19,
+            }).addTo(leafletMap);
+
+            // Subtle dashed route lines radiating from Bentota
+            const routes = [
+                ['bentota', 'hikkaduwa', 'galle'],
+                ['bentota', 'sinharaja', 'udawalawe', 'yala'],
+                ['bentota', 'kandy', 'dambulla', 'sigiriya'],
+                ['kandy', 'nuwara-eliya', 'ella'],
+            ];
+            routes.forEach((seq) => {
+                const pts = seq.filter((s) => data[s]).map((s) => [data[s].lat, data[s].lng]);
+                if (pts.length > 1) {
+                    L.polyline(pts, {
+                        color: '#123B50',
+                        weight: 2,
+                        opacity: 0.35,
+                        dashArray: '5, 6',
+                    }).addTo(leafletMap);
+                }
+            });
+
+            const bounds = [];
+            Object.keys(data).forEach((slug) => {
+                const item = data[slug];
+                bounds.push([item.lat, item.lng]);
+                const size = item.isHome ? 22 : 18;
+                const icon = L.divIcon({
+                    className: 'sl-leaflet-pin-wrap',
+                    html: `<div class="sl-leaflet-pin${item.isHome ? ' sl-leaflet-pin--home is-active' : ''}"></div>`,
+                    iconSize: [size, size],
+                    iconAnchor: [size / 2, size / 2],
+                });
+
+                const marker = L.marker([item.lat, item.lng], { icon, title: item.name }).addTo(leafletMap);
+                marker.bindTooltip(item.isHome ? `${item.name} · ${item.homeLabel}` : item.name, {
+                    direction: 'top',
+                    offset: [0, -10],
+                    className: 'sl-leaflet-tooltip',
+                });
+                marker.on('click', () => updateSpotlight(slug, false));
+                markers[slug] = marker;
+            });
+
+            if (bounds.length) {
+                leafletMap.fitBounds(bounds, { padding: [36, 36] });
+            }
+        };
+
+        if (typeof window.L !== 'undefined') {
+            initLeaflet();
+        } else {
+            window.addEventListener('load', initLeaflet);
+        }
     }
 })();
