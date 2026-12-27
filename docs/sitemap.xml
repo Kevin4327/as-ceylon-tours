@@ -1,0 +1,598 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/" />
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/" />
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/ru/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/" />
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/en/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/about" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/about" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/about" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/de/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/about" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/about" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/about" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/ru/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/about" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/about" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/about" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/en/tours</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours" />
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/de/tours</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours" />
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/ru/tours</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours" />
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/en/destinations</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/destinations" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/destinations" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/destinations" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/destinations" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/de/destinations</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/destinations" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/destinations" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/destinations" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/destinations" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/ru/destinations</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/destinations" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/destinations" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/destinations" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/destinations" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/en/gallery</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/gallery" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/gallery" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/gallery" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/gallery" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/de/gallery</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/gallery" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/gallery" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/gallery" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/gallery" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/ru/gallery</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/gallery" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/gallery" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/gallery" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/gallery" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/en/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/contact" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/contact" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/contact" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/de/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/contact" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/contact" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/contact" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/ru/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/contact" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/contact" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/contact" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/en/tours/bentota-river-safari</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/bentota-river-safari" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/bentota-river-safari" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/bentota-river-safari" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/bentota-river-safari" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/de/tours/bentota-river-safari</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/bentota-river-safari" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/bentota-river-safari" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/bentota-river-safari" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/bentota-river-safari" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/ru/tours/bentota-river-safari</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/bentota-river-safari" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/bentota-river-safari" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/bentota-river-safari" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/bentota-river-safari" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/en/tours/sea-fishing</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/sea-fishing" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/sea-fishing" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/sea-fishing" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/sea-fishing" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/de/tours/sea-fishing</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/sea-fishing" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/sea-fishing" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/sea-fishing" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/sea-fishing" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/ru/tours/sea-fishing</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/sea-fishing" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/sea-fishing" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/sea-fishing" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/sea-fishing" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/en/tours/river-fishing</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/river-fishing" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/river-fishing" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/river-fishing" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/river-fishing" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/de/tours/river-fishing</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/river-fishing" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/river-fishing" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/river-fishing" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/river-fishing" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/ru/tours/river-fishing</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/river-fishing" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/river-fishing" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/river-fishing" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/river-fishing" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/en/tours/turtle-hatchery</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/turtle-hatchery" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/turtle-hatchery" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/turtle-hatchery" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/turtle-hatchery" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/de/tours/turtle-hatchery</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/turtle-hatchery" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/turtle-hatchery" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/turtle-hatchery" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/turtle-hatchery" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/ru/tours/turtle-hatchery</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/turtle-hatchery" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/turtle-hatchery" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/turtle-hatchery" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/turtle-hatchery" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/en/tours/hikkaduwa-snorkeling</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/hikkaduwa-snorkeling" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/hikkaduwa-snorkeling" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/hikkaduwa-snorkeling" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/hikkaduwa-snorkeling" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/de/tours/hikkaduwa-snorkeling</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/hikkaduwa-snorkeling" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/hikkaduwa-snorkeling" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/hikkaduwa-snorkeling" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/hikkaduwa-snorkeling" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/ru/tours/hikkaduwa-snorkeling</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/hikkaduwa-snorkeling" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/hikkaduwa-snorkeling" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/hikkaduwa-snorkeling" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/hikkaduwa-snorkeling" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/en/tours/whale-dolphin-watching</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/whale-dolphin-watching" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/whale-dolphin-watching" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/whale-dolphin-watching" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/whale-dolphin-watching" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/de/tours/whale-dolphin-watching</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/whale-dolphin-watching" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/whale-dolphin-watching" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/whale-dolphin-watching" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/whale-dolphin-watching" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/ru/tours/whale-dolphin-watching</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/whale-dolphin-watching" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/whale-dolphin-watching" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/whale-dolphin-watching" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/whale-dolphin-watching" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/en/tours/water-sports</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/water-sports" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/water-sports" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/water-sports" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/water-sports" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/de/tours/water-sports</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/water-sports" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/water-sports" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/water-sports" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/water-sports" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/ru/tours/water-sports</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/water-sports" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/water-sports" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/water-sports" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/water-sports" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/en/tours/galle-fort</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/galle-fort" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/galle-fort" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/galle-fort" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/galle-fort" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/de/tours/galle-fort</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/galle-fort" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/galle-fort" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/galle-fort" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/galle-fort" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/ru/tours/galle-fort</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/galle-fort" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/galle-fort" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/galle-fort" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/galle-fort" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/en/tours/kandy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/kandy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/kandy" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/kandy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/kandy" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/de/tours/kandy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/kandy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/kandy" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/kandy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/kandy" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/ru/tours/kandy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/kandy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/kandy" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/kandy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/kandy" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/en/tours/dambulla</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/dambulla" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/dambulla" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/dambulla" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/dambulla" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/de/tours/dambulla</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/dambulla" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/dambulla" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/dambulla" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/dambulla" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/ru/tours/dambulla</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/dambulla" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/dambulla" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/dambulla" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/dambulla" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/en/tours/sigiriya</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/sigiriya" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/sigiriya" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/sigiriya" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/sigiriya" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/de/tours/sigiriya</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/sigiriya" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/sigiriya" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/sigiriya" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/sigiriya" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/ru/tours/sigiriya</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/sigiriya" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/sigiriya" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/sigiriya" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/sigiriya" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/en/tours/yala-national-park</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/yala-national-park" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/yala-national-park" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/yala-national-park" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/yala-national-park" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/de/tours/yala-national-park</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/yala-national-park" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/yala-national-park" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/yala-national-park" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/yala-national-park" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/ru/tours/yala-national-park</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/yala-national-park" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/yala-national-park" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/yala-national-park" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/yala-national-park" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/en/tours/udawalawe-national-park</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/udawalawe-national-park" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/udawalawe-national-park" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/udawalawe-national-park" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/udawalawe-national-park" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/de/tours/udawalawe-national-park</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/udawalawe-national-park" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/udawalawe-national-park" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/udawalawe-national-park" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/udawalawe-national-park" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/ru/tours/udawalawe-national-park</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/udawalawe-national-park" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/udawalawe-national-park" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/udawalawe-national-park" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/udawalawe-national-park" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/en/tours/sinharaja-rain-forest</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/sinharaja-rain-forest" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/sinharaja-rain-forest" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/sinharaja-rain-forest" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/sinharaja-rain-forest" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/de/tours/sinharaja-rain-forest</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/sinharaja-rain-forest" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/sinharaja-rain-forest" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/sinharaja-rain-forest" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/sinharaja-rain-forest" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/ru/tours/sinharaja-rain-forest</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/sinharaja-rain-forest" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/sinharaja-rain-forest" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/sinharaja-rain-forest" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/sinharaja-rain-forest" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/en/tours/nuwara-eliya</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/nuwara-eliya" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/nuwara-eliya" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/nuwara-eliya" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/nuwara-eliya" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/de/tours/nuwara-eliya</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/nuwara-eliya" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/nuwara-eliya" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/nuwara-eliya" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/nuwara-eliya" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/ru/tours/nuwara-eliya</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/nuwara-eliya" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/nuwara-eliya" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/nuwara-eliya" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/nuwara-eliya" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/en/tours/ella</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/ella" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/ella" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/ella" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/ella" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/de/tours/ella</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/ella" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/ella" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/ella" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/ella" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://kevin4327.github.io/as-ceylon-tours/ru/tours/ella</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/ella" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kevin4327.github.io/as-ceylon-tours/de/tours/ella" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kevin4327.github.io/as-ceylon-tours/ru/tours/ella" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kevin4327.github.io/as-ceylon-tours/en/tours/ella" />
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+</urlset>

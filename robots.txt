@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /config/
+Disallow: /includes/
+Disallow: /data/
+Disallow: /languages/
+Disallow: /pages/
+
+Sitemap: /sitemap.xml

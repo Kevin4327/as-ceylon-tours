@@ -1,0 +1,74 @@
+/* hallmark: v2.0.0 | theme: coastal-editorial (custom) | genre: editorial | signature: full-bleed Bentota aerial hero with slide counter and vertical rail */
+/* critique: palette locked to client brief (#123B50, #167D83, #F3EBDD, #FFFFFF, #242B30) with Cyrillic+German Cormorant Garamond and Manrope */
+
+:root {
+    /* Brand Palette */
+    --color-ocean:          #123B50;
+    --color-ocean-deep:     #0C2938;
+    --color-teal:           #167D83;
+    --color-teal-dark:      #116267;
+    --color-sand:           #F3EBDD;
+    --color-sand-soft:      #FAF6EE;
+    --color-white:          #FFFFFF;
+    --color-charcoal:       #242B30;
+    --color-muted:          #526069;
+    --color-border:         #E2D9C9;
+    --color-border-subtle:  rgba(18, 59, 80, 0.12);
+    --color-border-light:   rgba(255, 255, 255, 0.28);
+
+    /* Surfaces & Overlays */
+    --surface-page:         var(--color-white);
+    --surface-warm:         var(--color-sand-soft);
+    --surface-sand:         var(--color-sand);
+    --surface-dark:         var(--color-ocean);
+    --surface-glass:        rgba(255, 255, 255, 0.16);
+    --surface-glass-hover:  rgba(255, 255, 255, 0.26);
+    --surface-header-solid: rgba(18, 59, 80, 0.96);
+    --overlay-hero-start:   rgba(12, 41, 56, 0.68);
+    --overlay-hero-mid:     rgba(12, 41, 56, 0.34);
+    --overlay-hero-end:     rgba(12, 41, 56, 0.18);
+    --overlay-card:         rgba(12, 41, 56, 0.72);
+    --overlay-lightbox:     rgba(12, 41, 56, 0.92);
+
+    /* Semantic Feedback */
+    --color-wa:             #1E8E5A;
+    --color-wa-hover:       #167348;
+    --color-success-bg:     #EAF6F0;
+    --color-success-text:   #155738;
+    --color-error-bg:       #FDF0EE;
+    --color-error-text:     #8E291F;
+
+    /* Typography (Full Latin, German & Cyrillic support) */
+    --font-display:         'Cormorant Garamond', Georgia, serif;
+    --font-body:            'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+    /* Type Scale */
+    --text-xs:              0.8125rem;
+    --text-sm:              0.9375rem;
+    --text-base:            1rem;
+    --text-lg:              1.125rem;
+    --text-xl:              1.375rem;
+    --text-2xl:             clamp(1.65rem, 2.5vw, 2.25rem);
+    --text-3xl:             clamp(2.1rem, 3.6vw, 3.1rem);
+    --text-hero:            clamp(2.5rem, 5.4vw, 4.5rem);
+
+    /* Layout & Rhythm */
+    --container-max:        1220px;
+    --container-narrow:     860px;
+    --gutter:               clamp(1.125rem, 3.5vw, 2.5rem);
+    --section-space:        clamp(3.75rem, 7vw, 6.25rem);
+    --gap-grid:             clamp(1.25rem, 2.5vw, 1.875rem);
+
+    /* Radii & Elevation */
+    --radius-sm:            6px;
+    --radius-md:            12px;
+    --radius-lg:            20px;
+    --radius-pill:          999px;
+    --shadow-soft:          0 12px 32px rgba(18, 59, 80, 0.08);
+    --shadow-lift:          0 18px 42px rgba(18, 59, 80, 0.14);
+
+    /* Motion */
+    --ease-out:             cubic-bezier(0.22, 1, 0.36, 1);
+    --dur-fast:             180ms;
+    --dur-med:              320ms;
+}

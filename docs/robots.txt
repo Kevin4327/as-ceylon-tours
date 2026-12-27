@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kevin4327.github.io/as-ceylon-tours/sitemap.xml
