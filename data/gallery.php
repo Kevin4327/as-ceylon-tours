@@ -17,6 +17,15 @@ return [
         ],
     ],
     [
+        'image'    => 'real/bentota-safari-photographers',
+        'category' => 'river-safari',
+        'alt'      => [
+            'en' => 'Travellers capturing memories aboard a boat beneath sunlit Bentota mangroves',
+            'de' => 'Reisende fotografieren an Bord eines Bootes unter sonnigen Mangroven in Bentota',
+            'ru' => 'Путешественницы фотографируются на лодке под солнечными манграми Бентоты',
+        ],
+    ],
+    [
         'image'    => 'real/bentota-safari-group',
         'category' => 'river-safari',
         'alt'      => [
@@ -88,6 +97,24 @@ return [
             'en' => 'Sport fishing boat cruising calm sunrise waters off Bentota',
             'de' => 'Angelboot auf dem ruhigen Meer vor Bentota bei Sonnenaufgang',
             'ru' => 'Рыболовная лодка на рассвете у берегов Бентоты',
+        ],
+    ],
+    [
+        'image'    => 'real/fishing-pelagic-catch',
+        'category' => 'fishing',
+        'alt'      => [
+            'en' => 'Fresh pelagic catch lined up aboard a Bentota sea fishing boat',
+            'de' => 'Frischer Hochseefang an Bord eines Angelboots in Bentota',
+            'ru' => 'Свежий морской улов на борту рыболовной лодки в Бентоте',
+        ],
+    ],
+    [
+        'image'    => 'real/fishing-reef-haul',
+        'category' => 'fishing',
+        'alt'      => [
+            'en' => 'Abundant reef fish haul from a Bentota coastal fishing tour',
+            'de' => 'Reicher Rifffisch-Fang einer Angeltour vor der Küste von Bentota',
+            'ru' => 'Богатый улов рифовой рыбы на морской рыбалке в Бентоте',
         ],
     ],
     [

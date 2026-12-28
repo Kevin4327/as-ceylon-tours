@@ -40,7 +40,7 @@ return [
         'bentota-river-safari' => [
             'category' => 'river-fishing',
             'image'    => 'editorial/hero-river-safari',
-            'gallery'  => ['editorial/hero-river-safari', 'real/bentota-safari-group', 'real/bentota-river-temple', 'real/bentota-crocodile', 'real/bentota-sea-eagle', 'real/bentota-monkeys'],
+            'gallery'  => ['editorial/hero-river-safari', 'real/bentota-safari-photographers', 'real/bentota-safari-group', 'real/bentota-river-temple', 'real/bentota-crocodile', 'real/bentota-sea-eagle', 'real/bentota-monkeys'],
             'title'    => [
                 'en' => 'Bentota River Safari',
                 'de' => 'Bentota Fluss-Safari',
@@ -91,7 +91,7 @@ return [
         'sea-fishing' => [
             'category' => 'river-fishing',
             'image'    => 'editorial/hero-sea-fishing',
-            'gallery'  => ['editorial/hero-sea-fishing', 'real/fishing-sea-boat', 'real/fishing-red-snapper', 'real/fishing-assorted-catch'],
+            'gallery'  => ['editorial/hero-sea-fishing', 'real/fishing-sea-boat', 'real/fishing-pelagic-catch', 'real/fishing-reef-haul', 'real/fishing-red-snapper', 'real/fishing-assorted-catch'],
             'title'    => [
                 'en' => 'Sea Fishing in Bentota',
                 'de' => 'Hochseeangeln in Bentota',
