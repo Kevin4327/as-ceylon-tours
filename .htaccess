@@ -2,9 +2,10 @@
 Options -Indexes
 RewriteEngine On
 
-# Force HTTPS in production (uncomment on live cPanel hosting with SSL)
-# RewriteCond %{HTTPS} off
-# RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+# Force HTTPS in production (excluding Let's Encrypt ACME challenge path)
+RewriteCond %{HTTPS} off
+RewriteCond %{REQUEST_URI} !^/\.well-known/acme-challenge/
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
 # Dynamic XML Sitemap
 RewriteRule ^sitemap\.xml$ sitemap.php [L,QSA]
