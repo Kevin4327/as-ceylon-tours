@@ -1,0 +1,6 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/blitikqr/asceylontours.com/
+    - /bin/mkdir -p "$DEPLOYPATH"
+    - /bin/cp -Rf index.php sitemap.php robots.txt .htaccess googled168913ae76dac3a.html assets config data includes languages pages "$DEPLOYPATH"

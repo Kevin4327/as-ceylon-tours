@@ -16,8 +16,8 @@ return [
     'experience_years'=> '20+',
 
     // Configurable business email — update once the official domain email is ready
-    'contact_email'   => 'info@asceylontours.example',
-    'email_configured'=> false, // Set to true once real SMTP / business email is configured on cPanel
+    'contact_email'   => 'info@asceylontours.com',
+    'email_configured'=> true,
 
     // Optional Google Maps embed URL — paste exact Google Business Profile embed URL when confirmed
     'google_maps_embed_url' => '',
