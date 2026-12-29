@@ -334,31 +334,39 @@ $previewGallery = array_slice($galleryData, 0, 9);
     </div>
 </section>
 
-<!-- Section 8B: Frequently Asked Questions (Answer-First AEO/GEO) -->
+<!-- Section 8B: Frequently Asked Questions (Clean Editorial Two-Column Layout) -->
 <?php if (!empty($T['home']['faq_items'])): ?>
 <section class="section section--warm" id="faq-section">
-    <div class="container container--narrow">
-        <div class="section-header">
-            <div class="section-header-copy">
+    <div class="container">
+        <div class="faq-layout">
+            <div class="faq-intro">
                 <h2 class="section-title"><?= e($T['home']['faq_heading']) ?></h2>
                 <p class="section-subtitle"><?= e($T['home']['faq_subtitle']) ?></p>
+                <div class="faq-intro-cta">
+                    <a class="btn btn--outline-dark" href="<?= e($waGeneral) ?>" target="_blank" rel="noopener noreferrer">
+                        <?= e($T['common']['chat_whatsapp']) ?>
+                    </a>
+                </div>
             </div>
-        </div>
 
-        <div class="faq-list">
-            <?php foreach ($T['home']['faq_items'] as $idx => $faq): ?>
-                <details class="faq-item"<?= $idx === 0 ? ' open' : '' ?>>
-                    <summary class="faq-question">
-                        <span><?= e($faq['q']) ?></span>
-                        <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-                            <path d="M6 9l6 6 6-6"/>
-                        </svg>
-                    </summary>
-                    <div class="faq-answer">
-                        <p><?= e($faq['a']) ?></p>
-                    </div>
-                </details>
-            <?php endforeach; ?>
+            <div class="faq-list">
+                <?php foreach ($T['home']['faq_items'] as $idx => $faq): ?>
+                    <details class="faq-item"<?= $idx === 0 ? ' open' : '' ?>>
+                        <summary class="faq-question">
+                            <span class="faq-num">0<?= $idx + 1 ?></span>
+                            <span class="faq-q-text"><?= e($faq['q']) ?></span>
+                            <span class="faq-icon" aria-hidden="true">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+                                    <path d="M12 5v14M5 12h14"/>
+                                </svg>
+                            </span>
+                        </summary>
+                        <div class="faq-answer">
+                            <p><?= e($faq['a']) ?></p>
+                        </div>
+                    </details>
+                <?php endforeach; ?>
+            </div>
         </div>
     </div>
 </section>
