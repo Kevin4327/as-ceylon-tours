@@ -27,9 +27,14 @@ $orgSchema = [
     ],
     'address'     => [
         '@type'           => 'PostalAddress',
+        'streetAddress'   => 'Pahurumulla',
         'addressLocality' => 'Bentota',
+        'postalCode'      => '80500',
         'addressCountry'  => 'LK',
     ],
+    'sameAs'      => array_values(array_filter([
+        $config['google_profile_url'] ?? '',
+    ])),
     'areaServed'  => [
         '@type' => 'Country',
         'name'  => 'Sri Lanka',

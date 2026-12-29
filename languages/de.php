@@ -46,6 +46,8 @@ return [
         'all_categories'    => 'Alle',
         'read_about_us'     => 'Ihren Guide kennenlernen',
         'available_tours'   => 'Passende Erlebnisse',
+        'google_profile'    => 'Google-Unternehmensprofil',
+        'view_on_google'    => 'Alle Bewertungen auf Google ansehen',
     ],
 
     'home' => [
@@ -141,6 +143,10 @@ return [
         'trust_body_1'  => 'Eine Reise durch ein fremdes Land wird besonders entspannt, wenn ein verlässlicher lokaler Ansprechpartner an Ihrer Seite ist. P. Gamini De Alwis bringt über 20 Jahre Erfahrung im sri-lankischen Tourismus mit – fest verwurzelt in Bentota.',
         'trust_body_2'  => 'Ob eine ruhige Fluss-Safari am Morgen, eine Angeltour vor der Küste von Bentota oder ein Kulturausflug ins Landesinnere: Sie sprechen von der ersten WhatsApp-Nachricht an direkt mit Gamini.',
         'trust_caption' => 'P. Gamini De Alwis mit internationalen Gästen in Sri Lanka',
+
+        'reviews_heading'  => 'Was unsere Gäste sagen',
+        'reviews_subtitle' => 'Echte Gästebewertungen von unserem Google-Profil in Bentota.',
+        'reviews_source'   => 'Google-Bewertung',
 
         'gallery_heading'  => 'Eindrücke unserer Touren',
         'gallery_subtitle' => 'Echte Momente von Bentota Fluss-Safaris, Angeltouren, Wildparks und Küstenausflügen.',

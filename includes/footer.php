@@ -69,6 +69,13 @@ $waFooter = wa_url($config, $lang);
                             <?= e($T['common']['chat_whatsapp']) ?>
                         </a>
                     </li>
+                    <?php if (!empty($config['google_profile_url'])): ?>
+                    <li>
+                        <a class="footer-wa-link" href="<?= e($config['google_profile_url']) ?>" target="_blank" rel="noopener noreferrer">
+                            <?= e($T['common']['google_profile']) ?>
+                        </a>
+                    </li>
+                    <?php endif; ?>
                 </ul>
                 <?php if (!empty($config['social'])): ?>
                     <div class="footer-social">

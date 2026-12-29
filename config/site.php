@@ -12,15 +12,16 @@ return [
     'phone_display'   => '+94 77 160 2820',
     'phone_href'      => '+94771602820',
     'whatsapp_number' => '94771602820',
-    'location'        => 'Bentota, Sri Lanka',
+    'location'        => 'Pahurumulla, Bentota 80500, Sri Lanka',
     'experience_years'=> '20+',
 
     // Configurable business email — update once the official domain email is ready
     'contact_email'   => 'info@asceylontours.com',
     'email_configured'=> true,
 
-    // Optional Google Maps embed URL — paste exact Google Business Profile embed URL when confirmed
-    'google_maps_embed_url' => '',
+    // Verified Google Business Profile & Maps embed
+    'google_profile_url'    => 'https://share.google/kGqXWLt73vLC6D3kG',
+    'google_maps_embed_url' => 'https://maps.google.com/maps?q=6.4311924,79.9954946&z=15&output=embed',
 
     // Optional social links — add only verified URLs when provided
     'social' => [

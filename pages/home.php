@@ -255,8 +255,64 @@ $previewGallery = array_slice($galleryData, 0, 9);
     </div>
 </section>
 
+<!-- Section 7B: Genuine Google Reviews Carousel -->
+<?php if (!empty($reviewsData)): ?>
+<section class="section section--warm" id="reviews-section" data-reviews-carousel>
+    <div class="container">
+        <div class="section-header">
+            <div class="section-header-copy">
+                <h2 class="section-title"><?= e($T['home']['reviews_heading']) ?></h2>
+                <p class="section-subtitle"><?= e($T['home']['reviews_subtitle']) ?></p>
+            </div>
+            <div class="reviews-header-actions">
+                <div class="reviews-nav">
+                    <button class="reviews-arrow" type="button" aria-label="Previous review" data-reviews-prev>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 18l-6-6 6-6"/></svg>
+                    </button>
+                    <button class="reviews-arrow" type="button" aria-label="Next review" data-reviews-next>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 18l6-6-6-6"/></svg>
+                    </button>
+                </div>
+                <?php if (!empty($config['google_profile_url'])): ?>
+                    <a class="btn btn--outline-dark" href="<?= e($config['google_profile_url']) ?>" target="_blank" rel="noopener noreferrer">
+                        <?= e($T['common']['view_on_google']) ?>
+                    </a>
+                <?php endif; ?>
+            </div>
+        </div>
+
+        <div class="reviews-track" data-reviews-track tabindex="0" aria-label="Guest reviews">
+            <?php foreach ($reviewsData as $rev): ?>
+                <article class="review-card">
+                    <div class="review-stars" aria-label="<?= (int) $rev['rating'] ?> out of 5 stars">
+                        <?php for ($s = 0; $s < (int) $rev['rating']; $s++): ?>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/>
+                            </svg>
+                        <?php endfor; ?>
+                    </div>
+                    <blockquote class="review-quote">
+                        <p>&ldquo;<?= e($rev['text'][$lang] ?? $rev['text']['en']) ?>&rdquo;</p>
+                    </blockquote>
+                    <div class="review-footer">
+                        <span class="review-author"><?= e($rev['author']) ?></span>
+                        <span class="review-source"><?= e($T['home']['reviews_source']) ?></span>
+                    </div>
+                </article>
+            <?php endforeach; ?>
+        </div>
+
+        <div class="reviews-dots" data-reviews-dots aria-hidden="true">
+            <?php foreach ($reviewsData as $rIdx => $_): ?>
+                <button class="reviews-dot<?= $rIdx === 0 ? ' is-active' : '' ?>" type="button" data-reviews-dot="<?= $rIdx ?>"></button>
+            <?php endforeach; ?>
+        </div>
+    </div>
+</section>
+<?php endif; ?>
+
 <!-- Section 8: Gallery Preview -->
-<section class="section section--warm" id="gallery-preview">
+<section class="section" id="gallery-preview">
     <div class="container">
         <div class="section-header">
             <div class="section-header-copy">

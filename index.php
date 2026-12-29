@@ -54,6 +54,7 @@ $T = require __DIR__ . "/languages/{$lang}.php";
 $toursData = require __DIR__ . '/data/tours.php';
 $destinationsData = require __DIR__ . '/data/destinations.php';
 $galleryData = require __DIR__ . '/data/gallery.php';
+$reviewsData = require __DIR__ . '/data/reviews.php';
 
 // Determine route
 $page = $segments[1] ?? 'home';

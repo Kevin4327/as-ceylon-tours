@@ -398,4 +398,41 @@
 
         targets.forEach((el) => io.observe(el));
     }
+
+    // 9. Google Reviews Carousel
+    const reviewsRoot = document.querySelector('[data-reviews-carousel]');
+    if (reviewsRoot) {
+        const track = reviewsRoot.querySelector('[data-reviews-track]');
+        const prevBtn = reviewsRoot.querySelector('[data-reviews-prev]');
+        const nextBtn = reviewsRoot.querySelector('[data-reviews-next]');
+        const dots = Array.from(reviewsRoot.querySelectorAll('[data-reviews-dot]'));
+        const cards = track ? Array.from(track.querySelectorAll('.review-card')) : [];
+
+        if (track && cards.length) {
+            const scrollToCard = (idx) => {
+                const target = cards[(idx + cards.length) % cards.length];
+                if (!target) return;
+                track.scrollTo({ left: target.offsetLeft - track.offsetLeft, behavior: 'smooth' });
+            };
+
+            const syncDots = () => {
+                let bestIdx = 0;
+                let bestDist = Infinity;
+                cards.forEach((card, i) => {
+                    const dist = Math.abs((card.offsetLeft - track.offsetLeft) - track.scrollLeft);
+                    if (dist < bestDist) {
+                        bestDist = dist;
+                        bestIdx = i;
+                    }
+                });
+                dots.forEach((d, i) => d.classList.toggle('is-active', i === bestIdx));
+                return bestIdx;
+            };
+
+            if (prevBtn) prevBtn.addEventListener('click', () => scrollToCard(syncDots() - 1));
+            if (nextBtn) nextBtn.addEventListener('click', () => scrollToCard(syncDots() + 1));
+            dots.forEach((d, i) => d.addEventListener('click', () => scrollToCard(i)));
+            track.addEventListener('scroll', syncDots, { passive: true });
+        }
+    }
 })();

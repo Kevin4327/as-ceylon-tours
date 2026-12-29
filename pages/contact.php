@@ -162,6 +162,11 @@ $csrf = csrf_token();
                     <a class="btn btn--outline-dark btn--full" href="tel:<?= e($config['phone_href']) ?>">
                         <?= e($T['common']['call_us']) ?> <?= e($config['phone_display']) ?>
                     </a>
+                    <?php if (!empty($config['google_profile_url'])): ?>
+                        <a class="btn btn--outline-dark btn--full" href="<?= e($config['google_profile_url']) ?>" target="_blank" rel="noopener noreferrer">
+                            <?= e($T['common']['google_profile']) ?>
+                        </a>
+                    <?php endif; ?>
                 </div>
 
                 <div class="map-box">
