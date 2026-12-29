@@ -153,6 +153,27 @@ return [
 
         'cta_heading' => 'Bereit, Sri Lanka zu entdecken?',
         'cta_desc'    => 'Lassen Sie uns gemeinsam ein unvergessliches Erlebnis in Sri Lanka planen. Schreiben Sie uns und entdecken Sie die Touren, die auf Sie warten.',
+
+        'faq_heading'  => 'Häufig gestellte Fragen',
+        'faq_subtitle' => 'Kurze, direkte Antworten für internationale Reisende, die Ausflüge ab Bentota und in Sri Lanka planen.',
+        'faq_items'    => [
+            [
+                'q' => 'Wo hat A S Ceylon Tours seinen Standort?',
+                'a' => 'A S Ceylon Tours hat seinen Sitz in Pahurumulla, Bentota (80500) an der Südwestküste Sri Lankas und wird von P. Gamini De Alwis mit über 20 Jahren Erfahrung im Tourismus geleitet.',
+            ],
+            [
+                'q' => 'Welche Sprachen werden bei Anfragen und Touren unterstützt?',
+                'a' => 'Wir betreuen internationale Gäste direkt auf Deutsch, Englisch und Russisch – von der ersten WhatsApp-Anfrage bis zur Abstimmung Ihrer Tour.',
+            ],
+            [
+                'q' => 'Wie kann ich eine Bentota Fluss-Safari oder Angeltour buchen?',
+                'a' => 'Am schnellsten erreichen Sie uns direkt per WhatsApp unter +94 77 160 2820 oder über das Anfrageformular auf unserer Kontaktseite. Ablauf und Details werden individuell nach Ihrem Zeitplan und Ihrer Gruppengröße abgestimmt.',
+            ],
+            [
+                'q' => 'Können mehrere Reiseziele in Sri Lanka kombiniert werden?',
+                'a' => 'Ja. Neben lokalen Erlebnissen in Bentota (Fluss-Safari, Hochsee- und Flussangeln, Wassersport, Schildkrötenstation) organisieren wir Ausflüge nach Galle, Hikkaduwa, Yala, Udawalawe, Sinharaja, Kandy, Dambulla, Sigiriya, Nuwara Eliya und Ella – abgestimmt auf Ihren Aufenthalt.',
+            ],
+        ],
     ],
 
     'about' => [

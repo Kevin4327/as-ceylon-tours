@@ -2,10 +2,11 @@
 Options -Indexes
 RewriteEngine On
 
-# Force HTTPS in production (excluding Let's Encrypt ACME challenge path)
-RewriteCond %{HTTPS} off
+# Force preferred hostname (non-www) and HTTPS in a single 301 hop (preserving ACME challenge)
 RewriteCond %{REQUEST_URI} !^/\.well-known/acme-challenge/
-RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\.asceylontours\.com$ [NC]
+RewriteRule ^(.*)$ https://asceylontours.com/$1 [L,R=301]
 
 # Dynamic XML Sitemap
 RewriteRule ^sitemap\.xml$ sitemap.php [L,QSA]

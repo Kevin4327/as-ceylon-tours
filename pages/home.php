@@ -334,6 +334,36 @@ $previewGallery = array_slice($galleryData, 0, 9);
     </div>
 </section>
 
+<!-- Section 8B: Frequently Asked Questions (Answer-First AEO/GEO) -->
+<?php if (!empty($T['home']['faq_items'])): ?>
+<section class="section section--warm" id="faq-section">
+    <div class="container container--narrow">
+        <div class="section-header">
+            <div class="section-header-copy">
+                <h2 class="section-title"><?= e($T['home']['faq_heading']) ?></h2>
+                <p class="section-subtitle"><?= e($T['home']['faq_subtitle']) ?></p>
+            </div>
+        </div>
+
+        <div class="faq-list">
+            <?php foreach ($T['home']['faq_items'] as $idx => $faq): ?>
+                <details class="faq-item"<?= $idx === 0 ? ' open' : '' ?>>
+                    <summary class="faq-question">
+                        <span><?= e($faq['q']) ?></span>
+                        <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                            <path d="M6 9l6 6 6-6"/>
+                        </svg>
+                    </summary>
+                    <div class="faq-answer">
+                        <p><?= e($faq['a']) ?></p>
+                    </div>
+                </details>
+            <?php endforeach; ?>
+        </div>
+    </div>
+</section>
+<?php endif; ?>
+
 <!-- Section 9: Final CTA -->
 <section class="section section--ocean">
     <div class="container">

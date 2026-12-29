@@ -6,4 +6,4 @@ Disallow: /data/
 Disallow: /languages/
 Disallow: /pages/
 
-Sitemap: /sitemap.xml
+Sitemap: https://asceylontours.com/sitemap.xml

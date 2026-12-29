@@ -101,13 +101,26 @@ function picture_tag(
         $fallbackSrc = asset_url('images/' . $relPathNoExt . '.png');
     }
 
+    $fallbackFs = is_file($jpgFs) ? $jpgFs : (is_file($pngFs) ? $pngFs : '');
+    $dimAttrs = '';
+    if ($fallbackFs !== '') {
+        static $dimCache = [];
+        if (!isset($dimCache[$fallbackFs])) {
+            $info = @getimagesize($fallbackFs);
+            $dimCache[$fallbackFs] = ($info && !empty($info[0]) && !empty($info[1]))
+                ? ' width="' . (int) $info[0] . '" height="' . (int) $info[1] . '"'
+                : '';
+        }
+        $dimAttrs = $dimCache[$fallbackFs];
+    }
+
     $html = '<picture>';
     if (is_file($webpFs)) {
         $webpSrc = asset_url('images/' . $relPathNoExt . '.webp');
         $html .= '<source srcset="' . e($webpSrc) . '" type="image/webp" sizes="' . e($sizes) . '">';
     }
     $cls = $class !== '' ? ' class="' . e($class) . '"' : '';
-    $html .= '<img src="' . e($fallbackSrc) . '" alt="' . e($alt) . '"' . $cls
+    $html .= '<img src="' . e($fallbackSrc) . '" alt="' . e($alt) . '"' . $cls . $dimAttrs
           . ' loading="' . $loading . '" decoding="' . $decoding . '"' . $fetchPriority . '>';
     $html .= '</picture>';
     return $html;

@@ -23,6 +23,10 @@ return [
     'google_profile_url'    => 'https://share.google/kGqXWLt73vLC6D3kG',
     'google_maps_embed_url' => 'https://maps.google.com/maps?q=6.4311924,79.9954946&z=15&output=embed',
 
+    // Preferred production origin & optional GA4 measurement ID (leave empty until owner provides)
+    'canonical_origin'      => 'https://asceylontours.com',
+    'ga4_measurement_id'    => '',
+
     // Optional social links — add only verified URLs when provided
     'social' => [
         // 'facebook'  => '',

@@ -8,6 +8,10 @@ require_once __DIR__ . '/includes/helpers.php';
 $toursData = require __DIR__ . '/data/tours.php';
 
 $base = rtrim(base_url(), '/');
+$isLocal = str_contains($base, '127.0.0.1') || str_contains($base, 'localhost');
+if (!$isLocal && !empty($config['canonical_origin'])) {
+    $base = rtrim($config['canonical_origin'], '/');
+}
 $langs = $config['supported_langs'];
 
 $routes = [
