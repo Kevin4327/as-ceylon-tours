@@ -140,8 +140,8 @@ return [
         'dest_subtitle' => 'Küstenorte, Nationalparks, historische Königsstädte und das nebelverhangene Hochland.',
 
         'trust_heading' => 'Sri Lanka mit Vertrauen entdecken',
-        'trust_body_1'  => 'Eine Reise durch ein fremdes Land wird besonders entspannt, wenn ein verlässlicher lokaler Ansprechpartner an Ihrer Seite ist. P. Gamini De Alwis bringt über 20 Jahre Erfahrung im sri-lankischen Tourismus mit – fest verwurzelt in Bentota.',
-        'trust_body_2'  => 'Ob eine ruhige Fluss-Safari am Morgen, eine Angeltour vor der Küste von Bentota oder ein Kulturausflug ins Landesinnere: Sie sprechen von der ersten WhatsApp-Nachricht an direkt mit Gamini.',
+        'trust_body_1'  => 'Eine Reise durch ein fremdes Land wird besonders entspannt, wenn ein verlässlicher lokaler Guide an Ihrer Seite ist. P. Gamini De Alwis bringt über 20 Jahre Erfahrung im sri-lankischen Tourismus mit – fest verwurzelt in Bentota und geschätzt von Gästen aus aller Welt.',
+        'trust_body_2'  => 'Gamini spricht Deutsch, Englisch und Russisch, sodass Sie sich von Anfang an gut verstanden und bestens aufgehoben fühlen. Ob eine ruhige Fluss-Safari, eine Angeltour vor der Küste von Bentota oder ein Kulturausflug ins Landesinnere: Sie stehen von der ersten WhatsApp-Nachricht an direkt mit ihm in Kontakt.',
         'trust_caption' => 'P. Gamini De Alwis mit internationalen Gästen in Sri Lanka',
 
         'reviews_heading'  => 'Was unsere Gäste sagen',
@@ -180,7 +180,7 @@ return [
         'hero_heading' => 'Sri Lanka mit lokalem Wissen erleben',
         'hero_sub'     => 'Herzliche Gastfreundschaft aus Bentota, gestützt auf über 20 Jahre Erfahrung im Tourismus.',
         'story_heading'=> 'Über A S Ceylon Tours',
-        'story_p1'     => 'A S Ceylon Tours ist ein sri-lankischer Reiseanbieter mit Sitz in Bentota, geleitet von P. Gamini De Alwis. Mit über 20 Jahren Erfahrung in der Tourismusbranche hilft Gamini internationalen Gästen, Sri Lanka entspannt und authentisch zu entdecken.',
+        'story_p1'     => 'A S Ceylon Tours ist ein sri-lankischer Reiseanbieter mit Sitz in Bentota, geleitet von P. Gamini De Alwis. Mit über 20 Jahren Erfahrung in der Tourismusbranche – und fließender Verständigung auf Deutsch, Englisch und Russisch – hilft Gamini internationalen Gästen persönlich dabei, Sri Lanka entspannt und authentisch zu entdecken.',
         'story_p2'     => 'Unsere Wurzeln liegen am Bentota-Fluss und an der Südküste, wo unsere Bentota Angeltouren und Fluss-Safaris Besuchern die tropischen Mangrovenlandschaften, Wasserwege und Küstengewässer näherbringen.',
         'story_p3'     => 'Über Bentota hinaus organisieren wir Ausflüge über die ganze Insel – vom historischen Galle Fort und den Riffen bei Hikkaduwa über die Nationalparks Yala und Udawalawe sowie den Sinharaja-Regenwald bis nach Kandy, Dambulla, Sigiriya, Nuwara Eliya und Ella.',
         'lang_heading' => 'Persönliche Betreuung in drei Sprachen',
