@@ -159,7 +159,7 @@ return [
         'faq_items'    => [
             [
                 'q' => 'Where is A S Ceylon Tours based?',
-                'a' => 'A S Ceylon Tours is based in Pahurumulla, Bentota (80500) on Sri Lanka’s south-west coast, operated by P. Gamini De Alwis with over 20 years of experience in Sri Lankan tourism.',
+                'a' => 'A S Ceylon Tours is based at Cinnamon Beach, Bentota (80500) on Sri Lanka’s south-west coast, operated by P. Gamini De Alwis with over 20 years of experience in Sri Lankan tourism.',
             ],
             [
                 'q' => 'Which languages are supported on tours and enquiries?',

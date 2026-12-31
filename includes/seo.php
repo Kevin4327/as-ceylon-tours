@@ -48,15 +48,15 @@ $orgNode = [
     'founder'         => ['@id' => $founderId],
     'address'         => [
         '@type'           => 'PostalAddress',
-        'streetAddress'   => 'Pahurumulla',
+        'streetAddress'   => 'Cinnamon Beach',
         'addressLocality' => 'Bentota',
         'postalCode'      => '80500',
         'addressCountry'  => 'LK',
     ],
     'geo'             => [
         '@type'     => 'GeoCoordinates',
-        'latitude'  => 6.4311924,
-        'longitude' => 79.9954946,
+        'latitude'  => 6.4258,
+        'longitude' => 79.9977,
     ],
     'areaServed'      => [
         '@type' => 'Country',

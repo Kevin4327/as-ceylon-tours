@@ -12,7 +12,7 @@ return [
     'phone_display'   => '+94 77 160 2820',
     'phone_href'      => '+94771602820',
     'whatsapp_number' => '94771602820',
-    'location'        => 'Pahurumulla, Bentota 80500, Sri Lanka',
+    'location'        => 'Cinnamon Beach, Bentota 80500, Sri Lanka',
     'experience_years'=> '20+',
 
     // Configurable business email — update once the official domain email is ready
@@ -21,7 +21,7 @@ return [
 
     // Verified Google Business Profile & Maps embed
     'google_profile_url'    => 'https://share.google/kGqXWLt73vLC6D3kG',
-    'google_maps_embed_url' => 'https://maps.google.com/maps?q=6.4311924,79.9954946&z=15&output=embed',
+    'google_maps_embed_url' => 'https://maps.google.com/maps?q=Cinnamon+Bentota+Beach,+Bentota,+Sri+Lanka&z=15&output=embed',
 
     // Preferred production origin & optional GA4 measurement ID (leave empty until owner provides)
     'canonical_origin'      => 'https://asceylontours.com',

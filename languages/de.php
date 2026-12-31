@@ -159,7 +159,7 @@ return [
         'faq_items'    => [
             [
                 'q' => 'Wo hat A S Ceylon Tours seinen Standort?',
-                'a' => 'A S Ceylon Tours hat seinen Sitz in Pahurumulla, Bentota (80500) an der Südwestküste Sri Lankas und wird von P. Gamini De Alwis mit über 20 Jahren Erfahrung im Tourismus geleitet.',
+                'a' => 'A S Ceylon Tours hat seinen Sitz am Cinnamon Beach, Bentota (80500) an der Südwestküste Sri Lankas und wird von P. Gamini De Alwis mit über 20 Jahren Erfahrung im Tourismus geleitet.',
             ],
             [
                 'q' => 'Welche Sprachen werden bei Anfragen und Touren unterstützt?',
