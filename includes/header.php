@@ -18,7 +18,9 @@ $waGeneral = wa_url($config, $lang);
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <?php require __DIR__ . '/seo.php'; ?>
-    <link rel="icon" type="image/svg+xml" href="<?= e(asset_url('images/favicon.svg')) ?>">
+    <link rel="icon" type="image/png" sizes="64x64" href="<?= e(asset_url('images/favicon.png')) ?>">
+    <link rel="icon" href="<?= e(asset_url('images/favicon.ico')) ?>" sizes="any">
+    <link rel="apple-touch-icon" href="<?= e(asset_url('images/apple-touch-icon.png')) ?>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -31,14 +33,11 @@ $waGeneral = wa_url($config, $lang);
 <header class="site-header<?= $isHome ? ' site-header--overlay' : ' site-header--solid' ?>" data-header>
     <div class="container header-inner">
         <a class="brand" href="<?= e(url_for($lang, '')) ?>" aria-label="<?= e($config['brand_name']) ?>">
-            <span class="brand-mark" aria-hidden="true">
-                <svg width="32" height="32" viewBox="0 0 64 64" fill="none">
-                    <rect width="64" height="64" rx="16" fill="currentColor" fill-opacity="0.14"/>
-                    <circle cx="32" cy="32" r="25" stroke="currentColor" stroke-width="2.2" stroke-opacity="0.5"/>
-                    <circle cx="32" cy="21" r="6" fill="currentColor"/>
-                    <path d="M14 36.5C19.5 32.5 24.5 32.5 30 36.5C35.5 40.5 40.5 40.5 46 36.5C47.8 35.2 49.4 34.4 51 34" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"/>
-                    <path d="M14 45C19.5 41 24.5 41 30 45C35.5 49 40.5 49 46 45C47.8 43.7 49.4 42.9 51 42.5" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-opacity="0.78"/>
-                </svg>
+            <span class="brand-mark">
+                <picture>
+                    <source srcset="<?= e(asset_url('images/logo.webp')) ?>" type="image/webp">
+                    <img class="brand-logo-img" src="<?= e(asset_url('images/logo.png')) ?>" alt="" width="44" height="44" decoding="sync">
+                </picture>
             </span>
             <span class="brand-text">
                 <span class="brand-name"><?= e($config['brand_name']) ?></span>

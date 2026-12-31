@@ -10,8 +10,14 @@ $waFooter = wa_url($config, $lang);
         <div class="footer-grid">
             <div class="footer-brand">
                 <a class="brand brand--footer" href="<?= e(url_for($lang, '')) ?>">
-                    <span class="brand-name"><?= e($config['brand_name']) ?></span>
-                    <span class="brand-sub"><?= e($config['sub_brand']) ?></span>
+                    <picture>
+                        <source srcset="<?= e(asset_url('images/logo.webp')) ?>" type="image/webp">
+                        <img class="brand-logo-img brand-logo-img--footer" src="<?= e(asset_url('images/logo.png')) ?>" alt="<?= e($config['brand_name']) ?>" width="54" height="54" loading="lazy" decoding="async">
+                    </picture>
+                    <span class="brand-text">
+                        <span class="brand-name"><?= e($config['brand_name']) ?></span>
+                        <span class="brand-sub"><?= e($config['sub_brand']) ?></span>
+                    </span>
                 </a>
                 <p class="footer-desc"><?= e($T['footer']['description']) ?></p>
                 <div class="footer-langs">

@@ -44,6 +44,7 @@ $orgNode = [
     'url'             => $siteOrigin . '/en/',
     'telephone'       => $config['phone_display'],
     'email'           => $config['contact_email'],
+    'logo'            => $siteOrigin . '/assets/images/logo.png',
     'image'           => $siteOrigin . '/assets/images/editorial/hero-bentota-coast.jpg',
     'founder'         => ['@id' => $founderId],
     'address'         => [

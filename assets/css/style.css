@@ -142,7 +142,20 @@ ul, ol {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    color: var(--color-sand);
+    flex-shrink: 0;
+}
+
+.brand-logo-img {
+    width: 44px;
+    height: 44px;
+    border-radius: var(--radius-pill);
+    object-fit: cover;
+    box-shadow: 0 2px 10px rgba(12, 41, 56, 0.28);
+}
+
+.brand-logo-img--footer {
+    width: 54px;
+    height: 54px;
 }
 
 .brand-text {
@@ -1344,9 +1357,9 @@ ul, ol {
         font-size: 1.15rem;
     }
 
-    .brand-mark svg {
-        width: 28px;
-        height: 28px;
+    .brand-logo-img {
+        width: 36px;
+        height: 36px;
     }
 
     .lang-pill {
@@ -1791,9 +1804,9 @@ ul, ol {
 }
 
 .brand--footer {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0.2rem;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.85rem;
     margin-bottom: 1rem;
 }
 
