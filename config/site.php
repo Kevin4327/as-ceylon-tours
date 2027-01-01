@@ -15,9 +15,10 @@ return [
     'location'        => 'Cinnamon Beach, Bentota 80500, Sri Lanka',
     'experience_years'=> '20+',
 
-    // Public business email (forwards via cPanel to contact_recipient_email) & direct form recipient
+    // Public business email (forwards via cPanel) & direct form recipients
     'contact_email'           => 'info@asceylontours.com',
     'contact_recipient_email' => 'gaminialvis23@gmail.com',
+    'contact_cc_email'        => 'kevindoesclasses@gmail.com', // Temporary monitoring copy — clear to '' when done
     'email_configured'        => true,
 
     // Verified Google Business Profile & Maps embed

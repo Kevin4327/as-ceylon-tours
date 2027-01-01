@@ -83,6 +83,9 @@ if (($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST') {
                 'From: ' . $config['brand_name'] . ' <' . $fromEmail . '>',
                 'Reply-To: ' . $safeName . ' <' . $safeEmail . '>',
             ];
+            if (!empty($config['contact_cc_email'])) {
+                $headers[] = 'Cc: ' . $config['contact_cc_email'];
+            }
             $sent = @mail(
                 $recipient,
                 'New Tour Enquiry: ' . $tourLabel,
