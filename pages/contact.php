@@ -71,18 +71,24 @@ if (($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST') {
 
         $_SESSION['last_contact_submit'] = time();
 
-        if (!empty($config['email_configured']) && !empty($config['contact_email'])) {
+        $recipient = !empty($config['contact_recipient_email'])
+            ? $config['contact_recipient_email']
+            : $config['contact_email'];
+
+        if (!empty($config['email_configured']) && !empty($recipient)) {
+            $fromEmail = $config['contact_email'] ?: 'info@asceylontours.com';
             $headers = [
                 'MIME-Version: 1.0',
                 'Content-Type: text/plain; charset=UTF-8',
-                'From: ' . $config['brand_name'] . ' <' . $config['contact_email'] . '>',
+                'From: ' . $config['brand_name'] . ' <' . $fromEmail . '>',
                 'Reply-To: ' . $safeName . ' <' . $safeEmail . '>',
             ];
             $sent = @mail(
-                $config['contact_email'],
+                $recipient,
                 'New Tour Enquiry: ' . $tourLabel,
                 $body,
-                implode("\r\n", $headers)
+                implode("\r\n", $headers),
+                '-f ' . $fromEmail
             );
             if ($sent) {
                 $formStatus = 'success';
@@ -143,6 +149,12 @@ $csrf = csrf_token();
                         <dt class="contact-list-label"><?= e($contactT['phone_label']) ?></dt>
                         <dd class="contact-list-val" style="margin:0;">
                             <a href="tel:<?= e($config['phone_href']) ?>"><?= e($config['phone_display']) ?></a>
+                        </dd>
+                    </div>
+                    <div>
+                        <dt class="contact-list-label"><?= e($fieldsT['email']) ?></dt>
+                        <dd class="contact-list-val" style="margin:0; font-size: var(--text-base);">
+                            <a href="mailto:<?= e($config['contact_email']) ?>"><?= e($config['contact_email']) ?></a>
                         </dd>
                     </div>
                     <div>

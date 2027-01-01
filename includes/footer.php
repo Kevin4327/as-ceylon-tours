@@ -71,6 +71,9 @@ $waFooter = wa_url($config, $lang);
                         <a href="tel:<?= e($config['phone_href']) ?>"><?= e($config['phone_display']) ?></a>
                     </li>
                     <li>
+                        <a href="mailto:<?= e($config['contact_email']) ?>"><?= e($config['contact_email']) ?></a>
+                    </li>
+                    <li>
                         <a class="footer-wa-link" href="<?= e($waFooter) ?>" target="_blank" rel="noopener noreferrer">
                             <?= e($T['common']['chat_whatsapp']) ?>
                         </a>
